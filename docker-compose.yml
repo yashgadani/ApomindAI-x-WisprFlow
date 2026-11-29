@@ -1,0 +1,26 @@
+# ApoMind AI Mentor — start with one command:
+#   docker compose up --build
+# Then open http://localhost:3000
+#
+# No keys are required to start. Without an AI key the app still opens,
+# PDF upload and note search work, and the app shows a "key not set" message
+# for written answers. To enable answers, copy .env.example to .env and add a key
+# (Docker Compose reads .env automatically; it is optional).
+
+services:
+  app:
+    build: .
+    image: apomind-ai-mentor
+    container_name: apomind-ai-mentor
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      AI_PROVIDER: ${AI_PROVIDER:-gemini}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      ANTHROPIC_MODEL: ${ANTHROPIC_MODEL:-claude-haiku-5-5}
+    restart: unless-stopped

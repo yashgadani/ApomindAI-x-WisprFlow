@@ -127,7 +127,7 @@ async function llm(prompt, { signal, json } = {}) {
       const fn = (prompt, o = {}) => llm(prompt, { signal: o.signal }).then(text => ({ text }));
       fn.json = async (prompt, o = {}) => parseJson(await llm(prompt, { signal: o.signal, json: true }));
       AI = fn;
-    } else banner("No AI key set. Add your API key in the .env file and restart the server (see README). Upload and search still work.");
+    } else banner("AI key not set. The app works for uploading notes and searching them; to get written answers, add an API key in .env and restart (see README).");
   } catch { banner("The local server isn't running, so written answers are off. Run npm start and open http://localhost:3000 (see README). Upload and search still work."); }
 })();
 function banner(text) { const b = $("capBanner"); b.hidden = false; b.textContent = text; }

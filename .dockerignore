@@ -1,0 +1,7 @@
+.git
+.env
+node_modules
+docs
+sample-data
+*.zip
+apomind_knowledge_base.json
