@@ -59,8 +59,8 @@ More detail: [How it works](docs/HOW_IT_WORKS.md) · [Wispr Flow setup](docs/WIS
 
 ```bash
 # 1. Download the code
-git clone https://github.com/<your-username>/apomind-ai-mentor.git
-cd apomind-ai-mentor
+git clone https://github.com/yashgadani/ApomindAI-x-WisprFlow.git
+cd ApomindAI-x-WisprFlow
 
 # 2. Create your settings file
 cp .env.example .env          # Windows (Command Prompt): copy .env.example .env
@@ -79,6 +79,21 @@ You'll see:
 ```
 
 Open **<http://localhost:3000>** in your browser. Keep the terminal window open while you use the app; press `Ctrl + C` to stop it.
+
+### Or run with Docker (one command)
+
+Needs [Docker Desktop](https://www.docker.com/products/docker-desktop/) (includes Docker Compose).
+
+```bash
+git clone https://github.com/yashgadani/ApomindAI-x-WisprFlow.git
+cd ApomindAI-x-WisprFlow
+docker compose up --build
+```
+
+Open **<http://localhost:3000>**. Stop with `Ctrl + C` (or `docker compose down`).
+
+- **No keys needed to start.** Without a key the app opens normally, PDF upload and note search work, and a yellow **"AI key not set"** message appears for written answers.
+- **To enable answers:** `cp .env.example .env`, add one API key, then `docker compose up --build` again. Docker Compose reads `.env` automatically; it's optional.
 
 > **Didn't download with git?** On GitHub click **Code → Download ZIP**, unzip it, open a terminal in the unzipped folder and continue from step 2.
 
@@ -160,6 +175,8 @@ This is **Retrieval-Augmented Generation (RAG)**. Deep dive: [docs/HOW_IT_WORKS.
 
 ```
 apomind-ai-mentor/
+├── Dockerfile                 # Container image (Node 20, no dependencies)
+├── docker-compose.yml         # One-command start: docker compose up --build → http://localhost:3000
 ├── server.js                  # Local server: serves the app + calls the AI provider (keeps your key safe)
 ├── package.json               # "npm start" → node server.js (no dependencies)
 ├── .env.example               # Copy to .env and add your API key
@@ -235,7 +252,7 @@ Everything you upload becomes one JSON file:
 |---|---|
 | `npm: command not found` / `node: command not found` | Install Node.js 18+ from <https://nodejs.org> and reopen the terminal. |
 | `EADDRINUSE: address already in use` | Port 3000 is busy. Set `PORT=3001` in `.env` and open <http://localhost:3001>. |
-| Yellow banner: "No AI key set" | Add your key to `.env` (not `.env.example`) and restart the server. |
+| Yellow banner: "AI key not set" | Add your key to `.env` (not `.env.example`) and restart the server (or `docker compose up --build`). |
 | Yellow banner: "The local server isn't running" | You opened `index.html` directly. Run `npm start` and use <http://localhost:3000>. |
 | "The AI provider rejected the API key" | Check the key is correct, active and has credit; check `AI_PROVIDER` matches the key. |
 | Model not found error in the terminal | The default model may be retired — set a current model name in `.env` (e.g. `GEMINI_MODEL`). |
