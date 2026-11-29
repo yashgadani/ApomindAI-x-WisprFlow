@@ -1,0 +1,39 @@
+{
+ "version": 1,
+ "updatedAt": "2026-11-29T13:12:11.031Z",
+ "files": [
+  {
+   "name": "ApoMind demo notes",
+   "pages": 4,
+   "chunks": 4,
+   "emptyPages": 0,
+   "sample": true
+  }
+ ],
+ "chunks": [
+  {
+   "id": "ApoMind demo notes#p1#0",
+   "file": "ApoMind demo notes",
+   "page": 1,
+   "text": "Paracetamol (acetaminophen) is an analgesic and antipyretic with very weak anti-inflammatory action. Mechanism of action: it inhibits cyclooxygenase (COX) mainly in the central nervous system, reducing prostaglandin synthesis in the hypothalamus, which lowers fever and raises the pain threshold. In peripheral inflamed tissues, high levels of peroxides block its COX inhibition, which explains its poor anti-inflammatory effect. Part of its analgesic effect is also linked to its metabolite AM404 acting on TRPV1 and cannabinoid CB1 receptors in the brain. Toxicity: in overdose, the toxic metabolite NAPQI depletes glutathione and causes hepatotoxicity; the antidote is N-acetylcysteine."
+  },
+  {
+   "id": "ApoMind demo notes#p2#0",
+   "file": "ApoMind demo notes",
+   "page": 2,
+   "text": "Metformin is a biguanide oral antidiabetic drug used first-line in type 2 diabetes mellitus. Mechanism of action: it mainly decreases hepatic gluconeogenesis, partly by activating AMP-activated protein kinase (AMPK) after inhibiting mitochondrial respiratory chain complex I. It also increases peripheral glucose uptake and insulin sensitivity in muscle and reduces intestinal glucose absorption. It does not stimulate insulin release, so it does not cause hypoglycemia when used alone. Adverse effects: gastrointestinal upset, metallic taste, vitamin B12 deficiency on long-term use, and rarely lactic acidosis, especially in renal impairment."
+  },
+  {
+   "id": "ApoMind demo notes#p3#0",
+   "file": "ApoMind demo notes",
+   "page": 3,
+   "text": "Beta blockers are competitive antagonists at beta-adrenergic receptors. Non-selective beta blockers such as propranolol block both beta1 and beta2 receptors; cardioselective beta blockers such as atenolol and metoprolol mainly block beta1 receptors in the heart. They reduce heart rate, myocardial contractility and renin release, lowering blood pressure and cardiac oxygen demand. Uses: hypertension, angina pectoris, arrhythmias, post-myocardial infarction, migraine prophylaxis and essential tremor. Side effects: bradycardia, fatigue, cold extremities, bronchospasm (especially non-selective drugs, avoid in asthma) and masking of hypoglycemia symptoms in diabetics."
+  },
+  {
+   "id": "ApoMind demo notes#p4#0",
+   "file": "ApoMind demo notes",
+   "page": 4,
+   "text": "Bioavailability (F) is the fraction of an administered dose of unchanged drug that reaches the systemic circulation. By definition, intravenous bioavailability is 100%. Absolute bioavailability is calculated as F = (AUC oral x Dose IV) / (AUC IV x Dose oral). Factors that reduce oral bioavailability include first-pass metabolism in the liver and gut wall, poor aqueous solubility, poor membrane permeability, instability in gastric acid and efflux by P-glycoprotein. Relative bioavailability compares two formulations of the same drug and is used in bioequivalence studies."
+  }
+ ]
+}
