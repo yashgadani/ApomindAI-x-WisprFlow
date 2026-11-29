@@ -1,0 +1,15 @@
+{
+  "name": "apomind-ai-mentor",
+  "version": "0.1.0",
+  "description": "Voice-first AI Mentor for pharmacy entrance exams (GPAT, NIPER, Drug Inspector, Pharmacist). Speak in Gujarati or English with Wispr Flow; answers come only from ApoMind's uploaded notes.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["edtech", "pharmacy", "gpat", "niper", "rag", "voice", "wispr-flow", "gujarati"],
+  "author": "ApoMind Edutech Pvt Ltd",
+  "private": true
+}

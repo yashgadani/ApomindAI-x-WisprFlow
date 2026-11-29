@@ -1,0 +1,11 @@
+# Secrets — never commit your API keys
+.env
+
+# Dependencies / OS files
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Exported knowledge bases (may contain your private notes)
+*.knowledge_base.json
+apomind_knowledge_base.json
